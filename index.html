@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <section class="main">
+            <header>
+                <div class="title">
+                    <h1>Weather App</h1>
+                    <div class="controls">
+                        <input id="cityInput" type="search" placeholder="Enter city..." />
+                        <button id="searchBtn">Search</button>
+                        <button id="geoBtn" class="secondary">Use Location</button>
+                    </div>
+                </div>
+            </header>
+
+            <div id="status" class="status">Enter a city or use your location.</div>
+
+            <div id="weatherCard" class="weather" hidden>
+                <div class="icon" id="weatherIcon">☀️</div>
+                <div class="details">
+                    <div class="temp" id="temp">--°C</div>
+                    <div class="desc" id="description">--</div>
+                    <div class="meta">
+                        <div id="feels">Feels: --°C</div>
+                        <div id="humidity">Humidity: --%</div>
+                        <div id="wind">Wind: -- m/s</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="panel">
+            <div class="row">
+                <div class="label">Location:</div>
+                <div class="value" id="locName">—</div>
+            </div>
+            <div class="row">
+                <div class="label">Sunrise:</div>
+                <div class="value" id="sunrise">—</div>
+            </div>
+            <div class="row">
+                <div class="label">Sunset:</div>
+                <div class="value" id="sunset">—</div>
+            </div>
+            <div class="row">
+                <div class="label">Pressure:</div>
+                <div class="value" id="pressure">—</div>
+            </div>
+            <div class="row">
+                <div class="label">Visibility:</div>
+                <div class="value" id="visibility">—</div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
